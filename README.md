@@ -89,3 +89,10 @@ Trabajo Final Integrador – Talento Tech
 Carrera: Test Engineer  
 Diciembre de 2026.
 
+
+# Base de datos local
+inventario.db
+
+# Registro de movimientos
+movimientos.txt
+
